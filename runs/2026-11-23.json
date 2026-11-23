@@ -1,0 +1,998 @@
+{
+  "run": "2026-11-23",
+  "region": "UK",
+  "candidates": [
+    {
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "search": "Tate McRae Housewife",
+      "platform": "both",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "pop",
+        "sassy",
+        "dance"
+      ],
+      "suits": "Upbeat, attitude-heavy pop track.",
+      "licence": "platform",
+      "notes": "#1 on CreatorDB for the week of 18 Nov and #1 on Inmagic's Reels list (16 Nov); #2 on TikTok's own Trending Songs discover page (updated 16 Nov) and on MusicMaestro's US TikTok chart (6–12 Nov, via New Engen); NapoleonCat's November Reels roundup names a Housewife duo choreography. Many sources; no fresh count."
+    },
+    {
+      "title": "My Moon My Man",
+      "artist": "FINNEAS",
+      "search": "FINNEAS My Moon My Man",
+      "platform": "both",
+      "direction": "rising",
+      "uses": 547100,
+      "energy": "low",
+      "mood": [
+        "indie",
+        "soft",
+        "romantic"
+      ],
+      "suits": "Soft, intimate cover of a Feist song.",
+      "licence": "platform",
+      "notes": "A creator sound of FINNEAS's cover (by niki) is #1 on SocialPilot TikTok (17–25 Nov) at about 547.1K videos, labelled Peak; Tokchart's worldwide sounds chart (22 Nov) is led by a niki-credited original audio at about 844K videos, probably the same cover (unconfirmed); Virlo's top copied trend on 18 Nov ('My moon my man couple montage', 633 creators in 7 days)."
+    },
+    {
+      "title": "Stop the Wedding!",
+      "artist": "Ashe",
+      "search": "Ashe Stop the Wedding!",
+      "platform": "both",
+      "direction": "rising",
+      "uses": 82000,
+      "energy": "medium",
+      "mood": [
+        "pop",
+        "dramatic",
+        "storytelling"
+      ],
+      "suits": "Dramatic narrative pop song.",
+      "licence": "platform",
+      "notes": "#2 on CreatorDB for the week of 18 Nov, still gaining; #7 on SocialPilot Reels (17–25 Nov) with about 82K Reels, labelled Rising and more than doubled. Two sources; no newer figures since last run."
+    },
+    {
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "search": "Wham! Last Christmas",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 944000,
+      "energy": "medium",
+      "mood": [
+        "christmas",
+        "synth-pop",
+        "nostalgic"
+      ],
+      "suits": "Nostalgic 80s synth-pop Christmas song.",
+      "licence": "platform",
+      "notes": "#2 on SocialPilot Reels (17–25 Nov) with about 944K Reels, labelled Peak; among CreatorDB's top audios for 18 Nov; Later's Reels roundup (20 Nov) pairs the instrumental with a 'Dear Santa, I'm a size…' wishlist trend. Three sources; climbing."
+    },
+    {
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "search": "Mariah Carey All I Want for Christmas Is You",
+      "platform": "both",
+      "direction": "rising",
+      "uses": 16400000,
+      "energy": "high",
+      "mood": [
+        "christmas",
+        "pop",
+        "festive"
+      ],
+      "suits": "Classic upbeat Christmas pop song.",
+      "licence": "platform",
+      "notes": "#8 on SocialPilot TikTok (17–25 Nov) at about 16.4M videos, labelled Peak; #2 on Inmagic's Reels list (16 Nov); #3 on TikTok's Trending Songs discover page (16 Nov); on MusicMaestro's US TikTok chart (6–12 Nov, via New Engen). Huge cumulative use; seasonal, climbing into December."
+    },
+    {
+      "title": "It's Beginning to Look a Lot like Christmas",
+      "artist": "Michael Bublé",
+      "search": "Michael Bublé It's Beginning to Look a Lot like Christmas",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 1800000,
+      "energy": "medium",
+      "mood": [
+        "christmas",
+        "swing",
+        "festive"
+      ],
+      "suits": "Big-band style Christmas standard.",
+      "licence": "platform",
+      "notes": "#3 on SocialPilot Reels (17–25 Nov) with about 1.8M Reels, labelled Peak; CreatorDB's 'Biggest Reel Base' callout for the week of 18 Nov (about 1.8M Reels). Two sources."
+    },
+    {
+      "title": "Time",
+      "artist": "Pink Floyd",
+      "search": "Pink Floyd Time",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 467000,
+      "energy": "medium",
+      "mood": [
+        "progressive rock",
+        "atmospheric",
+        "classic"
+      ],
+      "suits": "Atmospheric classic prog-rock track with ticking clocks.",
+      "licence": "platform",
+      "notes": "#1 on SocialPilot Reels (17–25 Nov) with about 467K Reels, labelled Peak. No newer figures found since last run; the 'Time: then and now' TikTok use reported last run had no in-window source this run, so platform narrowed to Reels."
+    },
+    {
+      "title": "G.T.A. – Grand Trance Audio (San AndDreams)",
+      "artist": "Tahara (Br)",
+      "search": "Tahara (Br) G.T.A. – Grand Trance Audio (San AndDreams)",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "trance",
+        "electronic",
+        "game-inspired"
+      ],
+      "suits": "Trance-style electronic track tied to the GTA VI release.",
+      "licence": "platform",
+      "notes": "Named in the top three of Tokchart's worldwide TikTok sounds chart (22 Nov), though its table places it at #7 (about 34.8K videos a day). Single source, ranking inconsistent; new to this feed, tied to the GTA VI soundtrack release."
+    },
+    {
+      "title": "Flower In A Hurricane",
+      "artist": "Justice, Tame Impala, SZA",
+      "search": "Justice, Tame Impala, SZA Flower In A Hurricane",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "electronic",
+        "psychedelic",
+        "dance"
+      ],
+      "suits": "Electronic dance single with psychedelic pop vocals.",
+      "licence": "platform",
+      "notes": "#8 on Tokchart's worldwide TikTok sounds chart (22 Nov) and named among its top audios; the GTA VI single also reached #5 on Spotify's US daily chart on 19 Nov (AceShowbiz). One TikTok source plus streaming support; new to this feed."
+    },
+    {
+      "title": "Coming Up Roses",
+      "artist": "Harry Styles",
+      "search": "Harry Styles Coming Up Roses",
+      "platform": "both",
+      "direction": "rising",
+      "uses": 116000,
+      "energy": "medium",
+      "mood": [
+        "pop",
+        "romantic",
+        "warm"
+      ],
+      "suits": "Warm romantic pop song.",
+      "licence": "platform",
+      "notes": "#1 on MusicMaestro's US TikTok chart (6–12 Nov, via New Engen); #6 on SocialPilot Reels (17–25 Nov) with about 116K Reels (Rising); used in a trend in Later's Reels roundup (20 Nov). Three sources."
+    },
+    {
+      "title": "Rechazame",
+      "artist": "Prince Royce",
+      "search": "Prince Royce Rechazame",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "bachata",
+        "latin",
+        "romantic"
+      ],
+      "suits": "Romantic bachata song.",
+      "licence": "platform",
+      "notes": "#1 on TikTok's own Trending Songs discover page (updated 16 Nov, ordering on that page inconsistent); #1 on Tokchart's Latin genre chart (November) at about 128.5K a day. Two sources; back in the feed after a gap."
+    },
+    {
+      "title": "You're Under Arrest",
+      "artist": "ILLIT",
+      "search": "ILLIT You're Under Arrest",
+      "platform": "tiktok",
+      "direction": "rising",
+      "uses": 109800,
+      "energy": "high",
+      "mood": [
+        "k-pop",
+        "dance",
+        "playful"
+      ],
+      "suits": "Bouncy K-pop dance track.",
+      "licence": "platform",
+      "notes": "#7 on SocialPilot TikTok (17–25 Nov) at about 109.8K videos, labelled Rising. Single in-window count; no newer figures since last run."
+    },
+    {
+      "title": "November",
+      "artist": "Past Day",
+      "search": "Past Day November",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 142000,
+      "energy": "low",
+      "mood": [
+        "lo-fi",
+        "autumn",
+        "mellow"
+      ],
+      "suits": "Mellow seasonal autumn track.",
+      "licence": "platform",
+      "notes": "#5 on SocialPilot Reels (17–25 Nov) with about 142K Reels (Rising); #8 on CreatorDB for 18 Nov (Heat 48, Rising); on Snaplytics' Reels list (18 Nov). Three sources; seasonal."
+    },
+    {
+      "title": "Achchi Lagti Ho",
+      "artist": "Udit Narayan, Kavita Krishnamurthy",
+      "search": "Udit Narayan, Kavita Krishnamurthy Achchi Lagti Ho",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 4600000,
+      "energy": "medium",
+      "mood": [
+        "bollywood",
+        "romantic",
+        "duet"
+      ],
+      "suits": "Romantic Hindi film duet.",
+      "licence": "platform",
+      "notes": "#1 on Kabo's sampled Reels board (17 Nov) with about 4.6M Reels and about 37.9K new in 24h. Single source, no newer reading; Kabo says its board is a sample."
+    },
+    {
+      "title": "Paper Moon Static",
+      "artist": "Marnie Cusk",
+      "search": "Marnie Cusk Paper Moon Static",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "uses": 2000000,
+      "energy": "low",
+      "mood": [
+        "ambient",
+        "dreamy",
+        "instrumental"
+      ],
+      "suits": "Dreamy ambient instrumental.",
+      "licence": "platform",
+      "notes": "Top of Revid's 30-day most-reused index and its 'used by the most creators' sound on its trends page (22 Nov, Revid sample only); about 2M videos on Tokchart US (mid-Nov). Revid's weekly sample count is small."
+    },
+    {
+      "title": "Montagem da Chupeta",
+      "artist": "Lthiago",
+      "search": "Lthiago Montagem da Chupeta",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "uses": 1000000,
+      "energy": "high",
+      "mood": [
+        "funk",
+        "brazilian",
+        "bass"
+      ],
+      "suits": "Bass-heavy Brazilian funk montage.",
+      "licence": "platform",
+      "notes": "Top named audio on Tokchart's worldwide sounds chart (16 Nov), about 29K videos a day on 18 Nov; not named in the 22 Nov extract. Single, hedged source."
+    },
+    {
+      "title": "Christmas Market",
+      "artist": "Eoneun",
+      "search": "Eoneun Christmas Market",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 89000,
+      "energy": "low",
+      "mood": [
+        "christmas",
+        "cosy",
+        "instrumental"
+      ],
+      "suits": "Gentle cosy festive instrumental.",
+      "licence": "platform",
+      "notes": "#4 on SocialPilot Reels (17–25 Nov) with about 89K Reels, labelled Rising. Single source."
+    },
+    {
+      "title": "The Blue Danube Waltz",
+      "artist": "Royal Symphony Orchestra",
+      "search": "Royal Symphony Orchestra The Blue Danube Waltz",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 50000,
+      "energy": "medium",
+      "mood": [
+        "classical",
+        "waltz",
+        "elegant"
+      ],
+      "suits": "Elegant orchestral waltz.",
+      "licence": "platform",
+      "notes": "#11 on SocialPilot Reels (17–25 Nov) with about 50K Reels, labelled Rising; named in Later's Reels roundup (13 Nov). Two sources."
+    },
+    {
+      "title": "It's Time",
+      "artist": "Mariah Carey",
+      "search": "Mariah Carey It's Time",
+      "platform": "both",
+      "direction": "rising",
+      "uses": 52000,
+      "energy": "medium",
+      "mood": [
+        "christmas",
+        "spoken",
+        "meme"
+      ],
+      "suits": "Short festive 'it's time' Mariah clip.",
+      "licence": "platform",
+      "notes": "Epidemic Sound's November TikTok roundup names the 'It's TIME!' clip a top trend; an 'It's Time!' original audio has about 52K Reels on Scott Social's roundup (11 Nov); New Engen (13 Nov). Circulates as original audio."
+    },
+    {
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "search": "ADÉLA Nicole Kidman",
+      "platform": "both",
+      "direction": "peaking",
+      "energy": "high",
+      "mood": [
+        "electropop",
+        "dance",
+        "quirky"
+      ],
+      "suits": "Quirky electropop dance track.",
+      "licence": "platform",
+      "notes": "#4 on Inmagic's Reels list (16 Nov); near the top of Kabo's sampled board (17 Nov); #3 on CreatorDB for 11 Nov but not visible in the 18 Nov extract. Flattening."
+    },
+    {
+      "title": "BbY WOW",
+      "artist": "KAROL G, Judeline, rusowsky",
+      "search": "KAROL G, Judeline, rusowsky BbY WOW",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 1400000,
+      "energy": "high",
+      "mood": [
+        "reggaeton",
+        "latin",
+        "party"
+      ],
+      "suits": "Latin reggaeton party track.",
+      "licence": "platform",
+      "notes": "#3 on Kabo's sampled Reels board (17 Nov) with about 17.7K new in 24h, down from #1 on 13 Nov (about 1.4M Reels). Single source."
+    },
+    {
+      "title": "Chopin Nocturne No. 2 Piano Mono",
+      "artist": "moshimo sound design",
+      "search": "moshimo sound design Chopin Nocturne No. 2 Piano Mono",
+      "platform": "tiktok",
+      "direction": "rising",
+      "uses": 7000000,
+      "energy": "low",
+      "mood": [
+        "classical",
+        "piano",
+        "calm"
+      ],
+      "suits": "Solo classical piano nocturne.",
+      "licence": "platform",
+      "notes": "Top-three on Tokchart US (17 Nov) with about 7M videos and about +100K a day. Single source; no newer US reading found."
+    },
+    {
+      "title": "I Knew It, I Knew You",
+      "artist": "Taylor Swift",
+      "search": "Taylor Swift I Knew It, I Knew You",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 275000,
+      "energy": "medium",
+      "mood": [
+        "pop",
+        "reflective",
+        "storytelling"
+      ],
+      "suits": "Reflective storytelling pop song.",
+      "licence": "platform",
+      "notes": "#8 on SocialPilot Reels (17–25 Nov) with about 275K Reels, labelled Peak; in Scott Social's older-trends list (11 Nov). Two sources."
+    },
+    {
+      "title": "BEAUTY AND A BEAT X COLA (ALTÉGO MIX)",
+      "artist": "ALTÉGO",
+      "search": "ALTÉGO BEAUTY AND A BEAT X COLA (ALTÉGO MIX)",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 674000,
+      "energy": "high",
+      "mood": [
+        "mashup",
+        "dance",
+        "club"
+      ],
+      "suits": "High-energy pop/house mashup.",
+      "licence": "platform",
+      "notes": "#9 on SocialPilot Reels (17–25 Nov) with about 674K Reels, labelled Peak; about 91K posts for a 'Can I see your work?' portfolio trend on Scott Social (11 Nov). Two sources."
+    },
+    {
+      "title": "Mr. Brightside",
+      "artist": "The Killers",
+      "search": "The Killers Mr. Brightside",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 102000,
+      "energy": "high",
+      "mood": [
+        "indie rock",
+        "anthemic",
+        "nostalgic"
+      ],
+      "suits": "Anthemic 2000s indie-rock song.",
+      "licence": "platform",
+      "notes": "#10 on SocialPilot Reels (17–25 Nov) with about 102K Reels, labelled Peak. Single source."
+    },
+    {
+      "title": "Angel Of My Dreams",
+      "artist": "JADE",
+      "search": "JADE Angel Of My Dreams",
+      "platform": "reels",
+      "direction": "peaking",
+      "energy": "high",
+      "mood": [
+        "pop",
+        "dramatic",
+        "dance"
+      ],
+      "suits": "Dramatic dance-pop track.",
+      "licence": "platform",
+      "notes": "#3 on Inmagic's Reels list (16 Nov); #12 on CreatorDB (11 Nov). Two sources; no fresh count."
+    },
+    {
+      "title": "Upside Down",
+      "artist": "Diana Ross",
+      "search": "Diana Ross Upside Down",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 127000,
+      "energy": "high",
+      "mood": [
+        "disco",
+        "funk",
+        "retro"
+      ],
+      "suits": "Classic disco-funk track.",
+      "licence": "platform",
+      "notes": "On Inmagic's Reels list (16 Nov); about 127K posts on Scott Social (11 Nov); Virlo's November table labels the 'Upside Down makeup transition' as peaking. Three sources."
+    },
+    {
+      "title": "Dame Hombro",
+      "artist": "Bulin 47 & Kevin Wai & Breyco En Producidera",
+      "search": "Bulin 47 & Kevin Wai & Breyco En Producidera Dame Hombro",
+      "platform": "reels",
+      "direction": "peaking",
+      "energy": "high",
+      "mood": [
+        "dembow",
+        "latin",
+        "dance"
+      ],
+      "suits": "High-energy dembow dance track.",
+      "licence": "platform",
+      "notes": "On Inmagic's Reels list (16 Nov). Single in-window source; back after a run's absence, no fresh count."
+    },
+    {
+      "title": "Patient Zero",
+      "artist": "Taylor Swift",
+      "search": "Taylor Swift Patient Zero",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 53000,
+      "energy": "medium",
+      "mood": [
+        "pop",
+        "lyrical",
+        "storytelling"
+      ],
+      "suits": "Lyric-driven pop song.",
+      "licence": "platform",
+      "notes": "On Inmagic's Reels list (16 Nov); about 53K posts on Scott Social's roundup (11 Nov). Two sources; back in the feed."
+    },
+    {
+      "title": "November Rain",
+      "artist": "Guns N' Roses",
+      "search": "Guns N' Roses November Rain",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 322000,
+      "energy": "medium",
+      "mood": [
+        "rock ballad",
+        "cinematic",
+        "nostalgic"
+      ],
+      "suits": "Cinematic rock ballad.",
+      "licence": "platform",
+      "notes": "On Inmagic's Reels list (16 Nov); #9 on CreatorDB (11 Nov, about 322K Reels). Two sources; seasonal, likely to fade after November."
+    },
+    {
+      "title": "Whatcha Say",
+      "artist": "Jason Derulo",
+      "search": "Jason Derulo Whatcha Say",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "r&b",
+        "pop",
+        "2000s"
+      ],
+      "suits": "Late-2000s R&B-pop song built on a vocal sample hook.",
+      "licence": "platform",
+      "notes": "New Engen's November TikTok page names it as the sound for a Gossip Girl-style Thanksgiving dinner trend. Single source, no count; new to this feed, seasonal."
+    },
+    {
+      "title": "Chihiro",
+      "artist": "Billie Eilish",
+      "search": "Billie Eilish Chihiro",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 100000,
+      "energy": "low",
+      "mood": [
+        "alt-pop",
+        "moody",
+        "atmospheric"
+      ],
+      "suits": "Moody, atmospheric alt-pop track.",
+      "licence": "platform",
+      "notes": "NapoleonCat's November Reels roundup says over 100K Reels use it. Single source, exact date unclear; new to this feed."
+    },
+    {
+      "title": "APT.",
+      "artist": "ROSÉ & Bruno Mars",
+      "search": "ROSÉ & Bruno Mars APT.",
+      "platform": "reels",
+      "direction": "peaking",
+      "energy": "high",
+      "mood": [
+        "pop",
+        "upbeat",
+        "chant"
+      ],
+      "suits": "Upbeat pop song with a chant-along hook.",
+      "licence": "platform",
+      "notes": "Top of SoundMatcha's most-used Reels sounds chart (10 Nov). Single source, no count; long-running sound."
+    },
+    {
+      "title": "Loser",
+      "artist": "Tame Impala",
+      "search": "Tame Impala Loser",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 161000,
+      "energy": "medium",
+      "mood": [
+        "psychedelic pop",
+        "dreamy",
+        "groovy"
+      ],
+      "suits": "Dreamy psychedelic pop track with a groovy bass line.",
+      "licence": "platform",
+      "notes": "About 161K posts for a 'first in my bloodline' trend on Scott Social's roundup (11 Nov, page title still says October). Single source."
+    },
+    {
+      "title": "Someday We Will Dream About Today",
+      "artist": "The Sways",
+      "search": "The Sways Someday We Will Dream About Today",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 213000,
+      "energy": "medium",
+      "mood": [
+        "indie",
+        "nostalgic",
+        "warm"
+      ],
+      "suits": "Warm, nostalgic indie track.",
+      "licence": "platform",
+      "notes": "About 213K posts on Scott Social's roundup (11 Nov, page title still says October). Single source."
+    },
+    {
+      "title": "What You Waiting For?",
+      "artist": "Gwen Stefani",
+      "search": "Gwen Stefani What You Waiting For?",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 111000,
+      "energy": "high",
+      "mood": [
+        "pop",
+        "2000s",
+        "dramatic"
+      ],
+      "suits": "Dramatic mid-2000s pop-rock track.",
+      "licence": "platform",
+      "notes": "About 111K posts for a personal-growth B-roll trend on Scott Social's roundup (11 Nov). Single source this run."
+    },
+    {
+      "title": "Luminary",
+      "artist": "Joel Sunny",
+      "search": "Joel Sunny Luminary",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 86000,
+      "energy": "medium",
+      "mood": [
+        "cinematic",
+        "instrumental",
+        "uplifting"
+      ],
+      "suits": "Uplifting instrumental track.",
+      "licence": "platform",
+      "notes": "About 86K posts on Scott Social's roundup (11 Nov), marked usable by business accounts. Single source."
+    },
+    {
+      "title": "Sunset in Girona",
+      "artist": "Noah Preminger & Max Light",
+      "search": "Noah Preminger & Max Light Sunset in Girona",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "low",
+      "mood": [
+        "jazz",
+        "mellow",
+        "instrumental"
+      ],
+      "suits": "Mellow jazz instrumental.",
+      "licence": "platform",
+      "notes": "#1 on Metricool's global TikTok chart (16 Nov, via search extract). Single publisher, no count."
+    },
+    {
+      "title": "Self Aware",
+      "artist": "Mark Allan Wolfe",
+      "search": "Mark Allan Wolfe Self Aware",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "instrumental",
+        "uplifting",
+        "electronic"
+      ],
+      "suits": "Uplifting instrumental track.",
+      "licence": "platform",
+      "notes": "#2 on Metricool's global TikTok chart (16 Nov, via search extract); a Spotify playlist credits a different artist, so attribution is hedged. Single chart, no count."
+    },
+    {
+      "title": "Time Back",
+      "artist": "Sinny & 7vvch",
+      "search": "Sinny & 7vvch Time Back",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "medium",
+      "mood": [
+        "electronic",
+        "chill",
+        "instrumental"
+      ],
+      "suits": "Chilled electronic track.",
+      "licence": "platform",
+      "notes": "#3 on Metricool's global TikTok chart (16 Nov, via search extract). Single chart, no count."
+    },
+    {
+      "title": "Take Me (To The Moon)",
+      "artist": "Ian Asher & D A N N Y",
+      "search": "Ian Asher & D A N N Y Take Me (To The Moon)",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "medium",
+      "mood": [
+        "dance",
+        "electronic",
+        "uplifting"
+      ],
+      "suits": "Uplifting electronic dance track.",
+      "licence": "platform",
+      "notes": "#4 on Metricool's global TikTok chart (16 Nov, via search extract). Single chart, no count."
+    },
+    {
+      "title": "Final Game Showdown",
+      "artist": "ProdByLucK",
+      "search": "ProdByLucK Final Game Showdown",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "epic",
+        "beat",
+        "instrumental"
+      ],
+      "suits": "Dramatic instrumental beat.",
+      "licence": "platform",
+      "notes": "#5 on Metricool's global TikTok chart (16 Nov, via search extract). Single chart, no count."
+    },
+    {
+      "title": "Too Self Aware",
+      "artist": "Star Slinger",
+      "search": "Star Slinger Too Self Aware",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "electronic",
+        "instrumental",
+        "chill"
+      ],
+      "suits": "Laid-back electronic instrumental.",
+      "licence": "platform",
+      "notes": "#8 on Metricool's global TikTok chart (16 Nov, via search extract). Single chart, no count; new to this feed."
+    },
+    {
+      "title": "What More Can I Say",
+      "artist": "Teddy Swims",
+      "search": "Teddy Swims What More Can I Say",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "soul",
+        "pop",
+        "emotional"
+      ],
+      "suits": "Emotive soul-pop ballad.",
+      "licence": "platform",
+      "notes": "#9 on Metricool's global TikTok chart (16 Nov, via search extract). Single chart, no count."
+    },
+    {
+      "title": "Oh Yeah?",
+      "artist": "Steve Lacy",
+      "search": "Steve Lacy Oh Yeah?",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "indie",
+        "r&b",
+        "awkward"
+      ],
+      "suits": "Laid-back indie-R&B track.",
+      "licence": "platform",
+      "notes": "#7 on Buffer's November TikTok list (18 Nov) for a misreading-social-situations trend. Single source, no count."
+    },
+    {
+      "title": "Fade Into You",
+      "artist": "Mazzy Star",
+      "search": "Mazzy Star Fade Into You",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "low",
+      "mood": [
+        "dream pop",
+        "melancholy",
+        "autumn"
+      ],
+      "suits": "Slow, melancholic dream-pop song.",
+      "licence": "platform",
+      "notes": "Featured on SocialBee's TikTok songs page (12 Nov) paired with an autumn movie-clip line. Single source, no count."
+    },
+    {
+      "title": "Zany Emote",
+      "artist": "CsCrafty",
+      "search": "CsCrafty Zany Emote",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "game sound",
+        "meme",
+        "quirky"
+      ],
+      "suits": "Quirky video-game emote sound used as a meme.",
+      "licence": "platform",
+      "notes": "#2 on Revid's weekly sample (12 Nov), up about 231% week on week (Revid sample only). Single source; back in the feed."
+    },
+    {
+      "title": "Nicole Kidman Official Instrumental",
+      "artist": "Dan Swift Del Rey",
+      "search": "Dan Swift Del Rey Nicole Kidman Official Instrumental",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "high",
+      "mood": [
+        "electropop",
+        "instrumental",
+        "dance"
+      ],
+      "suits": "Instrumental version of an electropop track.",
+      "licence": "platform",
+      "notes": "#1 on Revid's weekly sample (12 Nov). Single source, Revid sample only."
+    },
+    {
+      "title": "Sunlit Wooden Porch",
+      "artist": "Noah James Wilson",
+      "search": "Noah James Wilson Sunlit Wooden Porch",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "low",
+      "mood": [
+        "acoustic",
+        "warm",
+        "instrumental"
+      ],
+      "suits": "Warm, gentle acoustic instrumental.",
+      "licence": "platform",
+      "notes": "#3 on Revid's weekly sample (12 Nov). Single source, Revid sample only; new to this feed."
+    },
+    {
+      "title": "BLUE WATER CANDY",
+      "artist": "DJ Allanzinho JP",
+      "search": "DJ Allanzinho JP BLUE WATER CANDY",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "high",
+      "mood": [
+        "funk",
+        "bass",
+        "dance"
+      ],
+      "suits": "Brazilian funk dance beat.",
+      "licence": "platform",
+      "notes": "#2 in Revid's 30-day most-reused index (22 Nov). Single publisher, Revid sample only."
+    },
+    {
+      "title": "this is our dance give credit lol",
+      "artist": "kara",
+      "search": "kara this is our dance give credit lol",
+      "platform": "tiktok",
+      "direction": "fading",
+      "energy": "medium",
+      "mood": [
+        "dance",
+        "original audio",
+        "playful"
+      ],
+      "suits": "Creator-made dance audio.",
+      "licence": "platform",
+      "notes": "#3 in Revid's 30-day index (22 Nov) but down from #2 on 8 Nov and off the weekly sample. Single source, Revid sample only."
+    },
+    {
+      "title": "Perhaps That Day Should Be Left Behind",
+      "artist": "Nula Music Records",
+      "search": "Nula Music Records Perhaps That Day Should Be Left Behind",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "uses": 176000,
+      "energy": "low",
+      "mood": [
+        "piano",
+        "wistful",
+        "instrumental"
+      ],
+      "suits": "Wistful piano instrumental.",
+      "licence": "platform",
+      "notes": "#1 on TikTok's Hot sound list with about 176K posts as reported by Jordan Brittley (captured 12 Nov). Single, secondary source."
+    },
+    {
+      "title": "Midnight Vibraphone Serenade",
+      "artist": "Fiona Pye",
+      "search": "Fiona Pye Midnight Vibraphone Serenade",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "uses": 570000,
+      "energy": "low",
+      "mood": [
+        "vibraphone",
+        "jazzy",
+        "instrumental"
+      ],
+      "suits": "Late-night jazzy vibraphone instrumental.",
+      "licence": "platform",
+      "notes": "About 570K posts on TikTok's Hot list as reported by Jordan Brittley (captured 12 Nov). Single, secondary source."
+    },
+    {
+      "title": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "search": "Brenda Lee Rockin' Around The Christmas Tree",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "christmas",
+        "rock and roll",
+        "festive"
+      ],
+      "suits": "Upbeat 50s rock-and-roll Christmas song.",
+      "licence": "platform",
+      "notes": "#7 in Revid's 30-day index (16 Nov); near the top of Soundcharts' worldwide TikTok chart for the week of 20 Nov (search extract, possibly cached). Seasonal; hedged."
+    },
+    {
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Dean Martin",
+      "search": "Dean Martin Let It Snow! Let It Snow! Let It Snow!",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "christmas",
+        "crooner",
+        "festive"
+      ],
+      "suits": "Classic crooner Christmas song.",
+      "licence": "platform",
+      "notes": "#4 in Revid's 30-day index (16 Nov). Single source, Revid sample only; seasonal."
+    },
+    {
+      "title": "GTA 6 (Grand Theft Auto Six Song)",
+      "artist": "E AURIX",
+      "search": "E AURIX GTA 6 (Grand Theft Auto Six Song)",
+      "platform": "reels",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "hip-hop",
+        "gaming",
+        "hype"
+      ],
+      "suits": "Hype hip-hop track themed on a video game.",
+      "licence": "platform",
+      "notes": "#6 on Snaplytics' Reels list (18 Nov). Single source, no count."
+    },
+    {
+      "title": "Ashke",
+      "artist": "Karan Aujla, Mxrci",
+      "search": "Karan Aujla, Mxrci Ashke",
+      "platform": "reels",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "punjabi",
+        "hip-hop",
+        "melodic"
+      ],
+      "suits": "Melodic Punjabi hip-hop track.",
+      "licence": "platform",
+      "notes": "New at #21 on Snaplytics' Reels list (18 Nov). Single source, no count."
+    },
+    {
+      "title": "Sahiba",
+      "artist": "Aditya Rikhari",
+      "search": "Aditya Rikhari Sahiba",
+      "platform": "reels",
+      "direction": "rising",
+      "energy": "low",
+      "mood": [
+        "hindi",
+        "romantic",
+        "acoustic"
+      ],
+      "suits": "Soft romantic Hindi acoustic song.",
+      "licence": "platform",
+      "notes": "New at #27 on Snaplytics' Reels list (18 Nov). Single source, no count."
+    },
+    {
+      "title": "God Bless the U.S.A.",
+      "artist": "Lee Greenwood",
+      "search": "Lee Greenwood God Bless the U.S.A.",
+      "platform": "reels",
+      "direction": "fading",
+      "uses": 161000,
+      "energy": "medium",
+      "mood": [
+        "country",
+        "patriotic",
+        "anthem"
+      ],
+      "suits": "Patriotic country anthem.",
+      "licence": "platform",
+      "notes": "#7 on Ignix's Instagram chart (16 Nov) with about 161K Reels, driven by Veterans Day (11 Nov). Single source; seasonal, past its date."
+    },
+    {
+      "title": "Courtesy of the Red, White and Blue",
+      "artist": "Toby Keith",
+      "search": "Toby Keith Courtesy of the Red, White and Blue",
+      "platform": "reels",
+      "direction": "fading",
+      "uses": 87000,
+      "energy": "high",
+      "mood": [
+        "country",
+        "patriotic",
+        "rock"
+      ],
+      "suits": "Patriotic country-rock song.",
+      "licence": "platform",
+      "notes": "#9 on Ignix's Instagram chart (16 Nov) with about 87K Reels, driven by Veterans Day (11 Nov). Single source; seasonal, past its date."
+    }
+  ]
+}
