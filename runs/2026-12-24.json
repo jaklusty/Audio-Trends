@@ -1,0 +1,923 @@
+{
+  "run": "2026-12-24",
+  "region": "UK",
+  "candidates": [
+    {
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "search": "Wham! Last Christmas",
+      "platform": "both",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "christmas",
+        "synth-pop",
+        "nostalgic"
+      ],
+      "suits": "A 1980s synth-pop Christmas song.",
+      "licence": "platform",
+      "notes": "#1 on Tokchart's worldwide songs (22 Dec, up from #2) and #1 on its US songs chart (23 Dec); ~136.9K videos a day in Tokchart's pop genre chart; tied #1 on Virlo's Reels sounds for the 7 days to 21 Dec (78 Reels in its sample)."
+    },
+    {
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "search": "Mariah Carey All I Want for Christmas Is You",
+      "platform": "both",
+      "direction": "peaking",
+      "energy": "high",
+      "mood": [
+        "christmas",
+        "pop",
+        "festive"
+      ],
+      "suits": "A 1990s pop Christmas anthem.",
+      "licence": "platform",
+      "notes": "#2 on Tokchart's worldwide songs (22 Dec, down from #1); among the top audios on Tokchart's UK sounds page (18 Dec, ~5M videos); #7 on Revid.ai's 30-day index (24 Dec, sample-based). Huge but at seasonal peak."
+    },
+    {
+      "title": "Hot Cocoa Swing",
+      "artist": "Peaceful Reveries",
+      "search": "Peaceful Reveries Hot Cocoa Swing",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 61000,
+      "energy": "low",
+      "mood": [
+        "jazz",
+        "cosy",
+        "instrumental"
+      ],
+      "suits": "A light swing-jazz instrumental with a cosy winter feel.",
+      "licence": "platform",
+      "notes": "Tied #1 on Virlo's Instagram Reels sounds for the 7 days to 21 Dec (78 Reels in its sample); #1, rising, 61K Reels on SocialPilot Reels trends (December, week before Christmas)."
+    },
+    {
+      "title": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "search": "Brenda Lee Rockin' Around The Christmas Tree",
+      "platform": "both",
+      "direction": "peaking",
+      "uses": 2000000,
+      "energy": "high",
+      "mood": [
+        "christmas",
+        "rock-and-roll",
+        "retro"
+      ],
+      "suits": "A 1950s rock-and-roll Christmas standard.",
+      "licence": "platform",
+      "notes": "#2 on Tokchart's US songs (23 Dec) and top three on its US sounds page (23 Dec, ~5M videos); #1 on CreatorDB's Instagram audio (week of 16 Dec, via search); peak, 2M Reels on SocialPilot Reels trends (December, week before Christmas)."
+    },
+    {
+      "title": "Elf: Main Title",
+      "artist": "Geek Music",
+      "search": "Geek Music Elf: Main Title",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "film score",
+        "christmas",
+        "whimsical"
+      ],
+      "suits": "A whimsical film-theme Christmas instrumental.",
+      "licence": "platform",
+      "notes": "Top three on Tokchart's US sounds page (23 Dec, ~950K videos, fast growth); #2 riser on YoTrends US (23 Dec); #13 on Revid.ai's 30-day index (24 Dec); in Buffer's TikTok roundup (18 Dec)."
+    },
+    {
+      "title": "Sunlight Bouncing Off the Walls",
+      "artist": "Tavian Mercer",
+      "search": "Tavian Mercer Sunlight Bouncing Off the Walls",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "indie",
+        "warm",
+        "bright"
+      ],
+      "suits": "A bright, warm indie track.",
+      "licence": "platform",
+      "notes": "#1 on Revid.ai's weekly TikTok chart (24 Dec, rising x3.1) and #2 on its 30-day index (sample-based, not TikTok totals). New this run. Single source, no use count."
+    },
+    {
+      "title": "Me Gan Gan",
+      "artist": "EF Moon",
+      "search": "EF Moon Me Gan Gan",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "pop",
+        "catchy"
+      ],
+      "suits": "A catchy pop track.",
+      "licence": "platform",
+      "notes": "#3 on Tokchart's worldwide songs (22 Dec), up from #6 last run. Single source, no use count."
+    },
+    {
+      "title": "Sayangku, Cintaku, Manisku",
+      "artist": "DJ Fidel",
+      "search": "DJ Fidel Sayangku, Cintaku, Manisku",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "dj remix",
+        "dance",
+        "upbeat"
+      ],
+      "suits": "A DJ dance remix.",
+      "licence": "platform",
+      "notes": "#5 on Tokchart's worldwide songs (22 Dec); #1 in Tokchart's pop genre chart (December, ~155.8K videos a day, #2 overall)."
+    },
+    {
+      "title": "ULTI AGAD",
+      "artist": "Grizzy Bub",
+      "search": "Grizzy Bub ULTI AGAD",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "high",
+      "mood": [
+        "hip-hop",
+        "rap",
+        "energetic"
+      ],
+      "suits": "A hip-hop/rap track.",
+      "licence": "platform",
+      "notes": "#4 on Tokchart's worldwide songs (22 Dec), down from #3; #1 in Tokchart's hip-hop/rap genre chart (December, ~131.5K videos a day)."
+    },
+    {
+      "title": "Cochita Consentida",
+      "artist": "Nico Salas",
+      "search": "Nico Salas Cochita Consentida",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "latin",
+        "pop",
+        "upbeat"
+      ],
+      "suits": "A Latin pop track.",
+      "licence": "platform",
+      "notes": "#7 on Tokchart's worldwide songs (22 Dec); #3 in Tokchart's pop genre chart (December, ~100.1K videos a day)."
+    },
+    {
+      "title": "Boom Clap",
+      "artist": "Charli XCX",
+      "search": "Charli XCX Boom Clap",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "uses": 3200000,
+      "energy": "high",
+      "mood": [
+        "pop",
+        "upbeat",
+        "electropop"
+      ],
+      "suits": "A bright electropop song with a punchy chorus.",
+      "licence": "platform",
+      "notes": "Peak, 3.2M videos (sped-up version) on SocialPilot TikTok trends (December, 15-25 Dec edition), which also places it #2 on TikTok's global song chart that week. Was peaking on 17 Dec; not in the 21 Dec run."
+    },
+    {
+      "title": "Christmas",
+      "artist": "neozilla",
+      "search": "neozilla Christmas",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "uses": 1500000,
+      "energy": "medium",
+      "mood": [
+        "christmas",
+        "festive",
+        "pop"
+      ],
+      "suits": "A festive Christmas song.",
+      "licence": "platform",
+      "notes": "Peak, 1.5M videos on SocialPilot TikTok trends (December, 15-25 Dec edition) (credited Cipta Santika & neozilla); among the top audios on Tokchart's UK sounds page (18 Dec). Was rising last run."
+    },
+    {
+      "title": "December Magic",
+      "artist": "Peaceful Reveries",
+      "search": "Peaceful Reveries December Magic",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 195000,
+      "energy": "low",
+      "mood": [
+        "instrumental",
+        "festive",
+        "gentle"
+      ],
+      "suits": "A soft festive instrumental.",
+      "licence": "platform",
+      "notes": "#1 on Tengi's trending Instagram audio (18 Dec, via search); #2, rising, 195K Reels on SocialPilot Reels trends (December, week before Christmas)."
+    },
+    {
+      "title": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
+      "search": "Kelly Clarkson Underneath the Tree",
+      "platform": "reels",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "christmas",
+        "pop",
+        "upbeat"
+      ],
+      "suits": "An upbeat modern pop Christmas song.",
+      "licence": "platform",
+      "notes": "#2 on Tengi's trending Instagram audio (18 Dec, via search); named as the sound behind 'Please Stop Asking Santa' Reels in December roundups."
+    },
+    {
+      "title": "The End Of The World - From \"Avengers: Doomsday\"",
+      "artist": "SIENNA SPIRO",
+      "search": "SIENNA SPIRO The End Of The World - From \"Avengers: Doomsday\"",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "cinematic",
+        "ballad",
+        "dramatic"
+      ],
+      "suits": "A dramatic cinematic ballad from a film soundtrack.",
+      "licence": "platform",
+      "notes": "Fastest-rising US sound on YoTrends (23 Dec); #11 on Revid.ai's 30-day index (24 Dec, sample-based). New this run."
+    },
+    {
+      "title": "DOD",
+      "artist": "JT",
+      "search": "JT DOD",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "uses": 716500,
+      "energy": "high",
+      "mood": [
+        "rap",
+        "confident",
+        "bold"
+      ],
+      "suits": "A rap track.",
+      "licence": "platform",
+      "notes": "Peak, 716.5K videos on SocialPilot TikTok trends (December, 15-25 Dec edition) (dance trend); featured in NewEngen's December TikTok trends. Was rising last run."
+    },
+    {
+      "title": "Deck the Halls x Blow the Whistle",
+      "artist": "Dj Izzy Duzzit",
+      "search": "Dj Izzy Duzzit Deck the Halls x Blow the Whistle",
+      "platform": "tiktok",
+      "direction": "rising",
+      "uses": 224900,
+      "energy": "high",
+      "mood": [
+        "christmas",
+        "mashup",
+        "hip-hop"
+      ],
+      "suits": "A festive hip-hop mashup of a Christmas carol.",
+      "licence": "platform",
+      "notes": "Rising, 224.9K videos on SocialPilot TikTok trends (December, 15-25 Dec edition). New this run. Single source."
+    },
+    {
+      "title": "Shotta's",
+      "artist": "Season 25",
+      "search": "Season 25 Shotta's",
+      "platform": "tiktok",
+      "direction": "rising",
+      "uses": 123500,
+      "energy": "high",
+      "mood": [
+        "rap",
+        "uk",
+        "bass"
+      ],
+      "suits": "A bass-heavy rap track.",
+      "licence": "platform",
+      "notes": "Rising, 123.5K videos on SocialPilot TikTok trends (December, 15-25 Dec edition). New this run. Single source."
+    },
+    {
+      "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
+      "artist": "Don Toliver",
+      "search": "Don Toliver VOGUE (feat. Tame Impala & FKA Twigs)",
+      "platform": "tiktok",
+      "direction": "rising",
+      "uses": 62100,
+      "energy": "medium",
+      "mood": [
+        "hip-hop",
+        "psychedelic",
+        "moody"
+      ],
+      "suits": "A psychedelic hip-hop track with a hazy, slow-building groove.",
+      "licence": "platform",
+      "notes": "Rising, 62.1K videos on SocialPilot TikTok trends (December, 15-25 Dec edition). Previously seen on Reels; single source this run."
+    },
+    {
+      "title": "Music All Over Her Body",
+      "artist": "Finn Askew",
+      "search": "Finn Askew Music All Over Her Body",
+      "platform": "tiktok",
+      "direction": "rising",
+      "uses": 45400,
+      "energy": "medium",
+      "mood": [
+        "pop",
+        "sensual",
+        "indie"
+      ],
+      "suits": "A smooth indie-pop song.",
+      "licence": "platform",
+      "notes": "Early stage, 45.4K videos on SocialPilot TikTok trends (December, 15-25 Dec edition). New this run. Single source."
+    },
+    {
+      "title": "Everything On Fire",
+      "artist": "Maia Toakley",
+      "search": "Maia Toakley Everything On Fire",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "uses": 236000,
+      "energy": "medium",
+      "mood": [
+        "pop",
+        "emotional",
+        "vocal"
+      ],
+      "suits": "An emotive vocal pop song.",
+      "licence": "platform",
+      "notes": "Peak, 236K videos on SocialPilot TikTok trends (December, 15-25 Dec edition); the artist also featured in the UK Official Trending Chart write-up for 15 Dec. New this run."
+    },
+    {
+      "title": "Margaret (feat. Bleachers)",
+      "artist": "Lana Del Rey",
+      "search": "Lana Del Rey Margaret (feat. Bleachers)",
+      "platform": "reels",
+      "direction": "rising",
+      "energy": "low",
+      "mood": [
+        "indie",
+        "romantic",
+        "mellow"
+      ],
+      "suits": "A mellow indie ballad.",
+      "licence": "platform",
+      "notes": "#3 on Virlo's Instagram Reels sounds for the 7 days to 21 Dec (74 Reels in its sample, up from 61 last run). Single source, sample count only."
+    },
+    {
+      "title": "It's the Most Wonderful Time of the Year",
+      "artist": "Andy Williams",
+      "search": "Andy Williams It's the Most Wonderful Time of the Year",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 571000,
+      "energy": "medium",
+      "mood": [
+        "christmas",
+        "crooner",
+        "orchestral"
+      ],
+      "suits": "A 1960s orchestral Christmas classic.",
+      "licence": "platform",
+      "notes": "#3 on Tengi (18 Dec) and #2 on CreatorDB (week of 16 Dec), both via search; peak, 571K Reels on SocialPilot Reels trends (December, week before Christmas)."
+    },
+    {
+      "title": "Run Rudolph Run",
+      "artist": "Chuck Berry",
+      "search": "Chuck Berry Run Rudolph Run",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 165000,
+      "energy": "high",
+      "mood": [
+        "christmas",
+        "rock-and-roll",
+        "driving"
+      ],
+      "suits": "A 1950s rock-and-roll Christmas track.",
+      "licence": "platform",
+      "notes": "#3 on CreatorDB's Instagram audio (week of 16 Dec, via search); rising, 165K Reels on SocialPilot Reels trends (December, week before Christmas); in Buffer's Instagram sounds roundup (17 Dec)."
+    },
+    {
+      "title": "Alice",
+      "artist": "Gdee",
+      "search": "Gdee Alice",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "pop",
+        "catchy",
+        "vocal"
+      ],
+      "suits": "A catchy vocal pop song.",
+      "licence": "platform",
+      "notes": "#6 on Tokchart's worldwide songs (22 Dec). New this run. Single source, no use count."
+    },
+    {
+      "title": "Jenny - Instrumental",
+      "artist": "Studio Killers",
+      "search": "Studio Killers Jenny - Instrumental",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "electropop",
+        "instrumental",
+        "bouncy"
+      ],
+      "suits": "An instrumental version of a bouncy electropop song.",
+      "licence": "platform",
+      "notes": "#3 on Tokchart's US songs chart (23 Dec). New this run. Single source, no use count."
+    },
+    {
+      "title": "Just A Dream",
+      "artist": "Nelly",
+      "search": "Nelly Just A Dream",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "hip-hop",
+        "pop",
+        "nostalgic"
+      ],
+      "suits": "A 2010 pop-rap ballad.",
+      "licence": "platform",
+      "notes": "#4 on Tokchart's US songs chart (23 Dec); also listed in Tokchart's genre charts (December). New this run."
+    },
+    {
+      "title": "原創音樂",
+      "artist": "Brandonlee",
+      "search": "Brandonlee 原創音樂",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "original audio",
+        "instrumental",
+        "mixed"
+      ],
+      "suits": "An original audio upload.",
+      "licence": "platform",
+      "notes": "Named among the top audios on Tokchart's US sounds page (23 Dec); the page's table places it fourth. New this run. Single source, no use count."
+    },
+    {
+      "title": "Demasiado Fanfarrón",
+      "artist": "Prieto Gang",
+      "search": "Prieto Gang Demasiado Fanfarrón",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "regional mexican",
+        "rap",
+        "bold"
+      ],
+      "suits": "A Mexican gangsta-rap track.",
+      "licence": "platform",
+      "notes": "#8 on Tokchart's worldwide songs (22 Dec), up from #9; in Tokchart's hip-hop/rap genre chart (~40.6K videos a day, credited El Prieto)."
+    },
+    {
+      "title": "1 Atau 2",
+      "artist": "Laila Ayu",
+      "search": "Laila Ayu 1 Atau 2",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "medium",
+      "mood": [
+        "pop",
+        "catchy"
+      ],
+      "suits": "An Indonesian pop track.",
+      "licence": "platform",
+      "notes": "#9 on Tokchart's worldwide songs (22 Dec), down from #8. Single source."
+    },
+    {
+      "title": "Ishqa (from \"Dar-E-Nijaat\")",
+      "artist": "Nabeel Shaukat Ali, Naveed Nashad, Osaf Fateh Ali Khan",
+      "search": "Nabeel Shaukat Ali, Naveed Nashad, Osaf Fateh Ali Khan Ishqa (from \"Dar-E-Nijaat\")",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "medium",
+      "mood": [
+        "soundtrack",
+        "romantic",
+        "south asian"
+      ],
+      "suits": "A South Asian film soundtrack song.",
+      "licence": "platform",
+      "notes": "#10 on Tokchart's worldwide songs (22 Dec), unchanged from last run. Single source."
+    },
+    {
+      "title": "Set Adrift On Memory Bliss",
+      "artist": "P.M. Dawn",
+      "search": "P.M. Dawn Set Adrift On Memory Bliss",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "low",
+      "mood": [
+        "hip-hop",
+        "dreamy",
+        "90s"
+      ],
+      "suits": "A dreamy early-1990s hip-hop song.",
+      "licence": "platform",
+      "notes": "In Tokchart's hip-hop/rap genre chart (December, ~58.3K videos a day). New this run. Single source."
+    },
+    {
+      "title": "Chopin Nocturne No. 2 Piano Mono",
+      "artist": "moshimo sound design",
+      "search": "moshimo sound design Chopin Nocturne No. 2 Piano Mono",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "low",
+      "mood": [
+        "classical",
+        "piano",
+        "melancholic"
+      ],
+      "suits": "A solo piano recording of a Chopin nocturne.",
+      "licence": "platform",
+      "notes": "#2 on Revid.ai's weekly chart (24 Dec, steady, -27% week on week) and #4 on its 30-day index (sample-based); #3 riser on YoTrends US (23 Dec). Slowing after rising last run."
+    },
+    {
+      "title": "I'm A Believer",
+      "artist": "Smash Mouth",
+      "search": "Smash Mouth I'm A Believer",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "high",
+      "mood": [
+        "pop-rock",
+        "upbeat",
+        "nostalgic"
+      ],
+      "suits": "An upbeat pop-rock cover of a 1960s song.",
+      "licence": "platform",
+      "notes": "#1 on Revid.ai's 30-day index of reused songs (24 Dec, sample-based) but not in its weekly top three. New this run. Single source, no use count."
+    },
+    {
+      "title": "Which One",
+      "artist": "JYT",
+      "search": "JYT Which One",
+      "platform": "tiktok",
+      "direction": "fading",
+      "energy": "medium",
+      "mood": [
+        "hip-hop",
+        "catchy",
+        "vocal"
+      ],
+      "suits": "A catchy vocal track.",
+      "licence": "platform",
+      "notes": "#3 on Revid.ai's weekly chart (24 Dec, labelled cooling) and #3 on its 30-day index (sample-based). New this run. Single source."
+    },
+    {
+      "title": "My Starlight Angel",
+      "artist": "Martina Beckley",
+      "search": "Martina Beckley My Starlight Angel",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "medium",
+      "mood": [
+        "doo-wop",
+        "festive",
+        "retro"
+      ],
+      "suits": "A doo-wop style holiday song.",
+      "licence": "platform",
+      "notes": "#5 on Revid.ai's 30-day index (24 Dec, sample-based); in Buffer's TikTok songs roundup (18 Dec). Was rising last run."
+    },
+    {
+      "title": "We Wish you a Merry Christmas",
+      "artist": "neozilla",
+      "search": "neozilla We Wish you a Merry Christmas",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "christmas",
+        "cover",
+        "festive"
+      ],
+      "suits": "A cover of the traditional carol.",
+      "licence": "platform",
+      "notes": "Cover named on Tokchart's homepage worldwide snapshot (24 Dec). Single source, and that page's dates have been inconsistent."
+    },
+    {
+      "title": "Holly Jolly Christmas",
+      "artist": "Michael Bublé",
+      "search": "Michael Bublé Holly Jolly Christmas",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 939000,
+      "energy": "medium",
+      "mood": [
+        "christmas",
+        "swing",
+        "crooner"
+      ],
+      "suits": "A big-band swing Christmas cover.",
+      "licence": "platform",
+      "notes": "Peak, 939K Reels on SocialPilot Reels trends (December, week before Christmas)."
+    },
+    {
+      "title": "December Really Said… (Original Audio)",
+      "artist": "justtrip.it",
+      "search": "justtrip.it December Really Said… (Original Audio)",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 1800000,
+      "energy": "medium",
+      "mood": [
+        "original audio",
+        "spoken",
+        "meme"
+      ],
+      "suits": "A creator original audio used as a template.",
+      "licence": "platform",
+      "notes": "Peak, 1.8M Reels on SocialPilot Reels trends (December, week before Christmas), listed as a format with its audio."
+    },
+    {
+      "title": "Human Nature",
+      "artist": "Michael Jackson",
+      "search": "Michael Jackson Human Nature",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 234000,
+      "energy": "low",
+      "mood": [
+        "pop",
+        "smooth",
+        "1980s"
+      ],
+      "suits": "A smooth 1980s pop ballad.",
+      "licence": "platform",
+      "notes": "Rising, 234K Reels on SocialPilot Reels trends (December, week before Christmas)."
+    },
+    {
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "search": "Darlene Love Christmas (Baby Please Come Home)",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 226000,
+      "energy": "high",
+      "mood": [
+        "christmas",
+        "wall-of-sound",
+        "retro"
+      ],
+      "suits": "A 1960s wall-of-sound Christmas song.",
+      "licence": "platform",
+      "notes": "Peak, 226K Reels on SocialPilot Reels trends (December, week before Christmas)."
+    },
+    {
+      "title": "White Christmas",
+      "artist": "The Drifters",
+      "search": "The Drifters White Christmas",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 133000,
+      "energy": "low",
+      "mood": [
+        "christmas",
+        "doo-wop",
+        "retro"
+      ],
+      "suits": "A 1950s doo-wop Christmas song.",
+      "licence": "platform",
+      "notes": "Peak, 133K Reels on SocialPilot Reels trends (December, week before Christmas), backing 'Elf on the Shelf' idea Reels."
+    },
+    {
+      "title": "Santa Baby",
+      "artist": "Gwen Stefani",
+      "search": "Gwen Stefani Santa Baby",
+      "platform": "reels",
+      "direction": "peaking",
+      "uses": 123000,
+      "energy": "medium",
+      "mood": [
+        "christmas",
+        "playful",
+        "pop"
+      ],
+      "suits": "A playful pop cover of a Christmas standard.",
+      "licence": "platform",
+      "notes": "Peak, 123K Reels on SocialPilot Reels trends (December, week before Christmas); also cited for glam holiday Reels in a December roundup."
+    },
+    {
+      "title": "ChatGPT Wrapped (Original Audio)",
+      "artist": "arti.djs",
+      "search": "arti.djs ChatGPT Wrapped (Original Audio)",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 98000,
+      "energy": "high",
+      "mood": [
+        "mashup",
+        "hip-hop",
+        "template"
+      ],
+      "suits": "A creator mashup audio used as a recap template.",
+      "licence": "platform",
+      "notes": "Rising, 98K Reels on SocialPilot Reels trends (December, week before Christmas) (God's Plan x Love Me mashup)."
+    },
+    {
+      "title": "Summer Love",
+      "artist": "Justin Timberlake",
+      "search": "Justin Timberlake Summer Love",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 74000,
+      "energy": "medium",
+      "mood": [
+        "pop",
+        "r&b",
+        "upbeat"
+      ],
+      "suits": "A 2000s pop/R&B track.",
+      "licence": "platform",
+      "notes": "Rising, 74K Reels on SocialPilot Reels trends (December, week before Christmas)."
+    },
+    {
+      "title": "Driving Home for Christmas",
+      "artist": "Chris Rea",
+      "search": "Chris Rea Driving Home for Christmas",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 66000,
+      "energy": "medium",
+      "mood": [
+        "christmas",
+        "soft-rock",
+        "nostalgic"
+      ],
+      "suits": "A 1980s soft-rock Christmas song.",
+      "licence": "platform",
+      "notes": "Rising, 66K Reels on SocialPilot Reels trends (December, week before Christmas)."
+    },
+    {
+      "title": "Snowman (Slowed Down)",
+      "artist": "Sia",
+      "search": "Sia Snowman (Slowed Down)",
+      "platform": "reels",
+      "direction": "rising",
+      "uses": 62000,
+      "energy": "low",
+      "mood": [
+        "christmas",
+        "slowed",
+        "dreamy"
+      ],
+      "suits": "A slowed-down version of a pop Christmas song.",
+      "licence": "platform",
+      "notes": "Rising, 62K Reels on SocialPilot Reels trends (December, week before Christmas)."
+    },
+    {
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "search": "ADÉLA Nicole Kidman",
+      "platform": "reels",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "electronic",
+        "dance",
+        "bold"
+      ],
+      "suits": "A bold electronic dance-pop track.",
+      "licence": "platform",
+      "notes": "#1 on Snaplytics' Instagram trending songs (23 Dec, via search). Single source, no use count."
+    },
+    {
+      "title": "Avengers: Doomsday Theme",
+      "artist": "Vagda Music",
+      "search": "Vagda Music Avengers: Doomsday Theme",
+      "platform": "reels",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "cinematic",
+        "orchestral",
+        "epic"
+      ],
+      "suits": "An epic cinematic orchestral theme.",
+      "licence": "platform",
+      "notes": "Listed on Tengi's niche Instagram audio pages (22 Dec, via search); related Doomsday audio trends noted on TikTok. Single source for Reels, no use count."
+    },
+    {
+      "title": "I'm With You",
+      "artist": "Avril Lavigne",
+      "search": "Avril Lavigne I'm With You",
+      "platform": "reels",
+      "direction": "rising",
+      "energy": "medium",
+      "mood": [
+        "pop-rock",
+        "emotional",
+        "2000s"
+      ],
+      "suits": "A 2000s pop-rock ballad.",
+      "licence": "platform",
+      "notes": "Virlo data cited by Chatfuel: 172 creators in the 7 days to 15 Dec, up from 69. No newer figure."
+    },
+    {
+      "title": "Mozart/Requiem \"Lacrimosa\"(1394506)",
+      "artist": "Mint",
+      "search": "Mint Mozart/Requiem \"Lacrimosa\"(1394506)",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "low",
+      "mood": [
+        "classical",
+        "choral",
+        "dramatic"
+      ],
+      "suits": "A dramatic choral classical piece.",
+      "licence": "platform",
+      "notes": "#4 riser on YoTrends US (23 Dec), small counts in its sample. New this run. Single source, no use count."
+    },
+    {
+      "title": "Kung Fu Fighting",
+      "artist": "Carl Douglas",
+      "search": "Carl Douglas Kung Fu Fighting",
+      "platform": "tiktok",
+      "direction": "peaking",
+      "energy": "high",
+      "mood": [
+        "disco",
+        "70s",
+        "comedy"
+      ],
+      "suits": "A 70s disco novelty song.",
+      "licence": "platform",
+      "notes": "#4 in Buffer's TikTok songs roundup (18 Dec). Single source, no use count; movement unclear."
+    },
+    {
+      "title": "original sound",
+      "artist": "Spotifyremixes_",
+      "search": "Spotifyremixes_ original sound",
+      "platform": "tiktok",
+      "direction": "rising",
+      "energy": "high",
+      "mood": [
+        "sped-up",
+        "80s",
+        "dance"
+      ],
+      "suits": "A sped-up, high-pitched edit of an 1980s dance-pop hit.",
+      "licence": "platform",
+      "notes": "#11 in Buffer's TikTok songs roundup (18 Dec): a sped-up version of Dead or Alive's 'You Spin Me Round (Like a Record)' used in a dance challenge. New this run. Single source."
+    },
+    {
+      "title": "CAN I RIDE",
+      "artist": "SIDEPIECE & 95 South",
+      "search": "SIDEPIECE & 95 South CAN I RIDE",
+      "platform": "tiktok",
+      "direction": "fading",
+      "energy": "high",
+      "mood": [
+        "house",
+        "dance",
+        "bass"
+      ],
+      "suits": "A bass-heavy house track.",
+      "licence": "platform",
+      "notes": "#16 on Revid.ai's 30-day index (24 Dec, sample-based); no longer on SocialPilot's current list. Was peaking last run."
+    },
+    {
+      "title": "Jingle Bell Rock Brazil",
+      "artist": "DJ Paul Bigata",
+      "search": "DJ Paul Bigata Jingle Bell Rock Brazil",
+      "platform": "tiktok",
+      "direction": "fading",
+      "energy": "high",
+      "mood": [
+        "funk",
+        "christmas",
+        "dance"
+      ],
+      "suits": "A Brazilian funk remix of a Christmas rock-and-roll standard.",
+      "licence": "platform",
+      "notes": "#6 on Revid.ai's 30-day index (24 Dec, sample-based) but gone from its weekly top three, where it led in mid-December. Was peaking last run."
+    },
+    {
+      "title": "Huss Huss Huss (original sound)",
+      "artist": "Zay",
+      "search": "Zay Huss Huss Huss (original sound)",
+      "platform": "tiktok",
+      "direction": "fading",
+      "energy": "medium",
+      "mood": [
+        "original audio",
+        "spoken",
+        "meme"
+      ],
+      "suits": "A short spoken-word creator clip.",
+      "licence": "platform",
+      "notes": "NewEngen's December TikTok trends still feature the 'locked in' trend on this sound; no newer count. Single source."
+    }
+  ]
+}
